@@ -1,18 +1,28 @@
 {
-  "generatedAt": "2026-12-04T07:48:34.676Z",
+  "generatedAt": "2026-12-04T16:53:55.592Z",
   "status": "ok",
   "totals": {
-    "flights": 17,
-    "blockMinutes": 1708,
+    "flights": 18,
+    "blockMinutes": 1791,
     "pilots": 2,
-    "pax": 1316,
+    "pax": 1366,
     "avgRating": 9.6
   },
   "last30": {
-    "flights": 17,
-    "blockMinutes": 1708
+    "flights": 18,
+    "blockMinutes": 1791
   },
   "recent": [
+    {
+      "flightNumber": "SWU1997",
+      "dep": "LIPB",
+      "arr": "EDDC",
+      "pilot": "Athan C.",
+      "aircraft": "DH8D",
+      "blockMin": 83,
+      "rating": 9.02,
+      "date": "2026-12-04T14:21:08.773Z"
+    },
     {
       "flightNumber": "SWU1963",
       "dep": "LIPB",
@@ -102,23 +112,13 @@
       "blockMin": 93,
       "rating": 9.15,
       "date": "2026-11-19T00:36:12.189Z"
-    },
-    {
-      "flightNumber": "SWU1919",
-      "dep": "LIRF",
-      "arr": "LIBC",
-      "pilot": "Athan C.",
-      "aircraft": "DH8D",
-      "blockMin": 72,
-      "rating": 10,
-      "date": "2026-11-18T00:10:10.343Z"
     }
   ],
   "topPilots": [
     {
       "name": "Athan C.",
-      "flights": 16,
-      "blockMinutes": 1607
+      "flights": 17,
+      "blockMinutes": 1690
     },
     {
       "name": "Manuel T.",
@@ -149,7 +149,7 @@
     },
     {
       "dep": "LIPB",
-      "arr": "EBAW",
+      "arr": "EDDC",
       "flights": 1
     }
   ]
