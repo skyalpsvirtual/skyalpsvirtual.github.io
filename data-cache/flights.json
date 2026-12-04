@@ -368,6 +368,29 @@
    "emergency": false,
    "closed": true,
    "deleted": false
+  },
+  "0aa2ab84dc29": {
+   "id": "0aa2ab84dc29",
+   "flightNumber": "SWU1963",
+   "dep": "LIPB",
+   "arr": "EBAW",
+   "pilotKey": "cb897d3e6037",
+   "pilot": "Manuel T.",
+   "aircraft": "DH8D",
+   "date": "2026-12-03T20:13:50.934Z",
+   "blockMin": 101,
+   "rating": 9.89,
+   "pax": 78,
+   "network": {
+    "name": "vatsim",
+    "pings": 123,
+    "pingsTotal": 125,
+    "ratio": 0.984,
+    "lastPing": "2026-12-03T20:13:10.706Z"
+   },
+   "emergency": false,
+   "closed": true,
+   "deleted": false
   }
  }
 }
