@@ -414,6 +414,29 @@
    "emergency": false,
    "closed": true,
    "deleted": false
+  },
+  "25434870a780": {
+   "id": "25434870a780",
+   "flightNumber": "SWU1964",
+   "dep": "EBAW",
+   "arr": "LIPB",
+   "pilotKey": "cb897d3e6037",
+   "pilot": "Manuel T.",
+   "aircraft": "DH8D",
+   "date": "2026-12-05T13:54:47.915Z",
+   "blockMin": 127,
+   "rating": 9.88,
+   "pax": 78,
+   "network": {
+    "name": "vatsim",
+    "pings": 147,
+    "pingsTotal": 147,
+    "ratio": 1,
+    "lastPing": "2026-12-05T13:54:13.074Z"
+   },
+   "emergency": false,
+   "closed": true,
+   "deleted": false
   }
  }
 }
