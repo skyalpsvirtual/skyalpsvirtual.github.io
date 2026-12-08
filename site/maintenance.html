@@ -4,20 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!--
-    Maintenance / "coming soon" page.
+    Maintenance page: "the website is down for a while, flights go on as usual on Newsky".
     Published in place of index.html when the GitHub variable MAINTENANCE_MODE is "on" (see README).
+    No date in it, so it can be reused for any maintenance.
     Self-contained on purpose: it only reuses the images and config.js of the main site.
   -->
-  <title>SkyAlps Virtual — Coming soon</title>
-  <meta name="description" content="SkyAlps Virtual, a free Dash 8-400 virtual airline on Newsky flying the real SkyAlps network from Bolzano, is getting ready for departure. The website opens soon.">
+  <title>SkyAlps Virtual — Website maintenance</title>
+  <meta name="description" content="SkyAlps Virtual is a free Dash 8-400 virtual airline on Newsky flying the real SkyAlps network from Bolzano. The website is briefly offline for maintenance; flights continue as usual on Newsky.">
   <meta name="theme-color" content="#04140e">
   <link rel="canonical" href="https://skyalpsvirtual.github.io/">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://skyalpsvirtual.github.io/">
   <meta property="og:site_name" content="SkyAlps Virtual">
-  <meta property="og:title" content="SkyAlps Virtual — Preparing for departure">
-  <meta property="og:description" content="Real SkyAlps routes and timetables, flown in the Dash 8-400 and tracked on Newsky. Opening soon.">
+  <meta property="og:title" content="SkyAlps Virtual — Back shortly">
+  <meta property="og:description" content="Our website is in the hangar for a quick check. Flights continue as usual on Newsky.">
   <meta property="og:image" content="https://skyalpsvirtual.github.io/assets/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -37,6 +38,7 @@
       --forest-950: #04140e;
       --forest-900: #072a1d;
       --mint: #6ef0c6;
+      --amber: #f2bd3f;
       --muted-light: #a8bbb1;
       --font-display: "Exo 2", system-ui, sans-serif;
       --font-body: "Barlow", system-ui, sans-serif;
@@ -115,15 +117,17 @@
     .board div + div { padding-left: 1.5rem; border-left: 1px solid rgba(255,255,255,.12); }
     .board dt { font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted-light); }
     .board dd { margin: .2rem 0 0; font-family: var(--font-display); font-weight: 800; font-size: 1.35rem; line-height: 1.2; }
+    /* Status lights: amber pulsing = website in maintenance, mint = operating normally */
     .status { display: inline-flex; align-items: center; gap: .6rem; color: var(--mint); }
     .status::before {
-      content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%;
-      background: var(--mint); animation: pulse 2s ease-out infinite;
+      content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%; background: currentColor;
     }
+    .status--work { color: var(--amber); }
+    .status--work::before { animation: pulse 2s ease-out infinite; }
     @keyframes pulse {
-      0%   { box-shadow: 0 0 0 0 rgba(110,240,198,.6); }
-      70%  { box-shadow: 0 0 0 10px rgba(110,240,198,0); }
-      100% { box-shadow: 0 0 0 0 rgba(110,240,198,0); }
+      0%   { box-shadow: 0 0 0 0 rgba(242,189,63,.6); }
+      70%  { box-shadow: 0 0 0 10px rgba(242,189,63,0); }
+      100% { box-shadow: 0 0 0 0 rgba(242,189,63,0); }
     }
 
     .legal { background: var(--forest-950); color: var(--muted-light); font-size: .82rem; padding: 1.25rem 0 1.5rem; }
@@ -168,24 +172,25 @@
     </header>
 
     <main class="content wrap">
-      <p class="eyebrow">Final checks in progress</p>
-      <h1>Preparing<br><span>for departure.</span></h1>
+      <p class="eyebrow">Scheduled maintenance</p>
+      <h1>Our website is<br><span>in the hangar.</span></h1>
       <p class="lead">
-        We're putting the finishing touches on our network, timetables and crew procedures.
-        The full website opens very soon, with the real SkyAlps routes flown in the
-        Dash&nbsp;8-400 and tracked on Newsky.
+        We're giving the SkyAlps Virtual website a quick check and will be back shortly.
+        Flight operations are not affected: book and fly in the Newsky app as usual,
+        every flight is still tracked and rated.
       </p>
-      <div class="cta js-discord" hidden>
-        <a class="btn btn--mint js-discord-link" href="#" target="_blank" rel="noopener">Join our Discord</a>
+      <div class="cta">
+        <a class="btn btn--mint js-newsky" href="https://newsky.app/airline/swu/info" target="_blank" rel="noopener">Our airline on Newsky</a>
+        <a class="btn btn--ghost js-discord" href="#" target="_blank" rel="noopener" hidden>Updates on Discord</a>
       </div>
     </main>
 
     <div class="strip">
       <dl class="board wrap">
+        <div><dt>Website</dt><dd><span class="status status--work">Back shortly</span></dd></div>
+        <div><dt>Flight ops</dt><dd><span class="status">Normal</span></dd></div>
+        <div><dt>Bookings</dt><dd>Open on Newsky</dd></div>
         <div><dt>Hub</dt><dd>LIPB Bolzano</dd></div>
-        <div><dt>Fleet</dt><dd>Dash 8-400</dd></div>
-        <div><dt>Platform</dt><dd>Newsky</dd></div>
-        <div><dt>Opening</dt><dd><time class="status" datetime="2026-11-20">Friday 20&nbsp;November</time></dd></div>
       </dl>
     </div>
   </div>
@@ -199,14 +204,17 @@
     </div>
   </footer>
 
-  <!-- Shows the Discord button as soon as discordUrl is filled in assets/js/config.js -->
+  <!-- Links from assets/js/config.js: Newsky airline page, and the Discord button once discordUrl is filled in. -->
   <script src="assets/js/config.js"></script>
   <script>
     (function () {
-      var url = (window.SKYALPS_CONFIG || {}).discordUrl;
-      if (!url) return;
-      document.querySelector(".js-discord-link").href = url;
-      document.querySelector(".js-discord").hidden = false;
+      var cfg = window.SKYALPS_CONFIG || {};
+      if (cfg.newskyJoinUrl) document.querySelector(".js-newsky").href = cfg.newskyJoinUrl;
+      if (cfg.discordUrl) {
+        var discord = document.querySelector(".js-discord");
+        discord.href = cfg.discordUrl;
+        discord.hidden = false;
+      }
     })();
   </script>
 </body>

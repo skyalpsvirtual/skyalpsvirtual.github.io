@@ -16,4 +16,8 @@ window.SKYALPS_CONFIG = {
 
   // Contact address shown in the footer. Empty = hidden.
   contactEmail: "skyalpsvirtual@protonmail.com",
+
+  // Winter holiday decoration (snowfall, fairy lights, festive greetings), in winter.js + winter.css.
+  // "auto" = shown every year from 1 December to 6 January, "on" = always, "off" = never.
+  winterTheme: "auto",
 };
