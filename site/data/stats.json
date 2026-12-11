@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:38:48.945Z",
+  "generatedAt": "2026-12-11T20:43:45.695Z",
   "status": "ok",
   "totals": {
     "flights": 19,
@@ -9,8 +9,8 @@
     "avgRating": 9.6
   },
   "last30": {
-    "flights": 14,
-    "blockMinutes": 1363
+    "flights": 13,
+    "blockMinutes": 1226
   },
   "recent": [
     {
@@ -117,8 +117,8 @@
   "topPilots": [
     {
       "name": "Athan C.",
-      "flights": 12,
-      "blockMinutes": 1135
+      "flights": 11,
+      "blockMinutes": 998
     },
     {
       "name": "Manuel T.",
